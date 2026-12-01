@@ -46,107 +46,61 @@ h3 {
   font-size: 30px;
   font-weight: bold;
   text-transform: uppercase;
-  text-decoration: underline;
   color: #4B0082;
 }
-p, li {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: 24px;
-  text-transform: uppercase;
-  line-height: 1.6;
-}
-.box-about {
-  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #ffecd2);
-  padding: 30px;
-  border-radius: 20px;
-  margin: 25px auto;
-  max-width: 850px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-  border: 3px solid white;
-}
-.box-skills {
-  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
-  padding: 30px;
-  border-radius: 20px;
-  margin: 25px auto;
-  max-width: 850px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-  border: 3px solid white;
-}
-.box {
+.card {
   background: white;
+  max-width: 700px;
+  margin: 20px auto;
   padding: 25px;
-  border-radius: 20px;
-  margin: 25px auto;
-  max-width: 850px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
 }
-.skill {
+p { font-size: 20px; }
+.btn {
   display: inline-block;
   background: #4B0082;
   color: white;
-  padding: 12px 22px;
-  margin: 8px;
-  border-radius: 25px;
-  font-size: 22px;
-  font-weight: bold;
-  text-transform: uppercase;
-  text-decoration: underline;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-}
-.project-img {
-  width: 100%;
-  max-width: 780px;
-  border-radius: 15px;
-  border: 3px solid #8B008B;
-  margin-top: 15px;
-}
-.btn {
-  display: inline-block;
-  background: #8B008B;
-  color: white;
   padding: 12px 25px;
-  border-radius: 25px;
-  text-decoration: none;
-  font-weight: bold;
-  margin: 10px;
   font-size: 20px;
-  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 25px;
+  margin: 10px;
 }
+.btn:hover { background: #8B008B; }
 </style>
 </head>
 <body>
 
 <h1>AARZOO SHAIKH</h1>
-<p class="subtitle">ASPIRING DATA ANALYST | BSC-IT STUDENT</p>
+<div class="subtitle">Data Analyst Portfolio</div>
 
-<div class="box-about">
-<h2>ABOUT ME</h2>
-<p>I'M A BSC-IT STUDENT AND ASPIRING DATA ANALYST WITH HANDS-ON PRACTICE IN SQL, EXCEL, PYTHON, AND POWER BI.</p>
-<p>I LOVE TURNING RAW DATA INTO CLEAR INSIGHTS THROUGH DASHBOARDS AND REPORTS. I ENJOY FINDING PATTERNS IN DATA AND PRESENTING IT IN A SIMPLE, EASY-TO-UNDERSTAND WAY.</p>
-<p>CURRENTLY BUILDING MY SKILLS THROUGH PRACTICE PROJECTS AND COURSEWORK. OPEN TO INTERNSHIPS, FRESHER ROLES, AND LEARNING OPPORTUNITIES IN DATA ANALYSIS.</p>
+<h2>About Me</h2>
+<div class="card">
+<p>Hi! I am Aarzoo Shaikh, a Data Analyst. I work on Excel, SQL and Data Visualization to convert data into useful insights.</p>
 </div>
 
-<div class="box-skills">
-<h2>MY SKILLS</h2>
-<span class="skill">SQL</span>
-<span class="skill">EXCEL</span>
-<span class="skill">PYTHON</span>
-<span class="skill">POWER BI</span>
-<span class="skill">DATA ANALYSIS</span>
-</div>
+<h2>My Projects</h2>
 
-<div class="box">
-<h2>MY PROJECTS</h2>
-
-<h3>1. ECOMMERCE ANALYSIS - SQL PROJECT</h3>
-<p>ANALYZED ECOMMERCE SALES DATA USING SQL TO FIND TOP PRODUCTS, TOP CUSTOMERS AND REVENUE TRENDS. USED JOINS, GROUP BY AND AGGREGATE FUNCTIONS TO GET BUSINESS INSIGHTS.</p>
-<p><b>TOOLS: SQL | EXCEL</b></p>
-<br><br>
-
-<h3>2. AIRLINE PASSENGER ANALYSIS - EXCEL DASHBOARD</h3>
-<p>CREATED INTERACTIVE EXCEL DASHBOARD FOR 1000 AIRLINE PASSENGERS. SHOWED GENDER-WISE AND CLASS-WISE ANALYSIS WITH SLICERS, PIVOT TABLES AND CHARTS.</p>
-<p><b>TOOLS: MS EXCEL | CHARTS | SLICERS | PIVOT TABLE | DASHBOARD</b></p>
-<img src="dashboard.png" class="project-img">
+<div class="card">
+<h3>✈️ Airline Dashboard</h3>
+<p>Airline booking data analysis with 5 sheets - Data, Pivot Table, Country, Gender and About. Interactive dashboard made in Excel.</p>
+<a class="btn" href="Airline Dashboard.xlsx" download>📥 Download Excel File</a>
 <br>
-<a href="airline-dashboard.xlsx" class="btn">DOWNLOAD EXCEL FILE</a>
+<a class="btn" href="Airline Dashboard.xlsx">👀 View File</a>
+</div>
+
+<div class="card">
+<h3>🏦 Banking SQL Project</h3>
+<p>Banking data analysis using SQL queries.</p>
+</div>
+
+<h2>Contact</h2>
+<div class="card">
+<p>Email: aarzoo@example.com</p>
+<p>GitHub: github.com/786shaikhaarzoo-2706</p>
+</div>
+
+</body>
+</html>

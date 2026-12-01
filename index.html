@@ -5,30 +5,47 @@
 <style>
 body {
   font-family: 'Times New Roman', Times, serif;
-  background: #fff0f5;
+  background: linear-gradient(135deg, #ffe6f2, #e6ccff, #cce6ff);
   color: #222;
   text-align: center;
   padding: 20px;
+  margin: 0;
 }
 h1 {
   font-family: 'Times New Roman', Times, serif;
-  font-size: 58px;
+  font-size: 62px;
+  font-weight: 900;
   text-transform: uppercase;
   text-decoration: underline;
-  color: #8B008B;
+  color: #4B0082;
+  text-shadow: 2px 2px 0px white;
+  margin-bottom: 5px;
+}
+.subtitle {
+  font-size: 26px;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: #4B0082;
+  color: white;
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 25px;
 }
 h2 {
   font-family: 'Times New Roman', Times, serif;
   font-size: 38px;
   text-transform: uppercase;
   text-decoration: underline;
-  color: #4B0082;
-  margin-top: 40px;
+  color: white;
+  background: linear-gradient(90deg, #8B008B, #4B0082);
+  padding: 12px;
+  border-radius: 10px;
 }
 h3 {
   font-size: 30px;
   text-transform: uppercase;
   text-decoration: underline;
+  color: #4B0082;
 }
 p, li {
   font-family: 'Times New Roman', Times, serif;
@@ -36,44 +53,78 @@ p, li {
   text-transform: uppercase;
   line-height: 1.6;
 }
+.box-about {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #ffecd2);
+  padding: 30px;
+  border-radius: 20px;
+  margin: 25px auto;
+  max-width: 850px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border: 3px solid white;
+}
+.box-skills {
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+  padding: 30px;
+  border-radius: 20px;
+  margin: 25px auto;
+  max-width: 850px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  border: 3px solid white;
+}
 .box {
   background: white;
   padding: 25px;
-  border-radius: 15px;
-  margin: 20px auto;
-  max-width: 800px;
-  box-shadow: 0 0 15px #e6b8e6;
+  border-radius: 20px;
+  margin: 25px auto;
+  max-width: 850px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
 }
 .skill {
   display: inline-block;
-  background: #8B008B;
+  background: #4B0082;
   color: white;
-  padding: 10px 20px;
+  padding: 12px 22px;
   margin: 8px;
-  border-radius: 20px;
+  border-radius: 25px;
   font-size: 22px;
+  font-weight: bold;
   text-transform: uppercase;
   text-decoration: underline;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
 }
-a {
-  font-size: 22px;
-  text-transform: uppercase;
+.project-img {
+  width: 100%;
+  max-width: 780px;
+  border-radius: 15px;
+  border: 3px solid #8B008B;
+  margin-top: 15px;
+}
+.btn {
+  display: inline-block;
+  background: #8B008B;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 10px;
+  font-size: 20px;
 }
 </style>
 </head>
 <body>
 
 <h1>AARZOO SHAIKH</h1>
-<p>ASPIRING DATA ANALYST | BSC-IT STUDENT</p>
+<p class="subtitle">ASPIRING DATA ANALYST | BSC-IT STUDENT</p>
 
-<div class="box">
+<div class="box-about">
 <h2>ABOUT ME</h2>
 <p>I'M A BSC-IT STUDENT AND ASPIRING DATA ANALYST WITH HANDS-ON PRACTICE IN SQL, EXCEL, PYTHON, AND POWER BI.</p>
 <p>I LOVE TURNING RAW DATA INTO CLEAR INSIGHTS THROUGH DASHBOARDS AND REPORTS. I ENJOY FINDING PATTERNS IN DATA AND PRESENTING IT IN A SIMPLE, EASY-TO-UNDERSTAND WAY.</p>
 <p>CURRENTLY BUILDING MY SKILLS THROUGH PRACTICE PROJECTS AND COURSEWORK. OPEN TO INTERNSHIPS, FRESHER ROLES, AND LEARNING OPPORTUNITIES IN DATA ANALYSIS.</p>
 </div>
 
-<div class="box">
+<div class="box-skills">
 <h2>MY SKILLS</h2>
 <span class="skill">SQL</span>
 <span class="skill">EXCEL</span>
@@ -84,10 +135,19 @@ a {
 
 <div class="box">
 <h2>MY PROJECTS</h2>
-<h3>HR ANALYTICS DASHBOARD</h3>
-<p>CREATED AN INTERACTIVE DASHBOARD USING POWER BI TO ANALYZE EMPLOYEE ATTRITION.</p>
-<h3>SALES ANALYSIS</h3>
-<p>ANALYZED SALES DATA USING EXCEL AND PYTHON TO FIND TRENDS AND INSIGHTS.</p>
+
+<h3>1. ECOMMERCE ANALYSIS - SQL PROJECT</h3>
+<p>ANALYZED ECOMMERCE SALES DATA USING SQL TO FIND TOP PRODUCTS, CUSTOMER BEHAVIOUR, TOTAL REVENUE AND ORDER TRENDS. USED JOINS, GROUP BY, AGGREGATE FUNCTIONS AND SUBQUERIES TO GET BUSINESS INSIGHTS.</p>
+<p><b>TOOLS: SQL | EXCEL</b></p>
+
+<br><br>
+
+<h3>2. GENDER ANALYSIS - EXCEL DASHBOARD</h3>
+<p>CREATED AN INTERACTIVE EXCEL DASHBOARD TO ANALYZE GENDER-WISE DATA. SHOWED TOTAL MALE 480, FEMALE 520 AND TOTAL 1000 WITH CHARTS AND SLICERS FOR EASY FILTERING.</p>
+<p><b>TOOLS: MS EXCEL | CHARTS | SLICERS | PIVOT TABLE</b></p>
+<img src="dashboard.png" class="project-img">
+<br>
+<a href="Gender.xlsx" class="btn">DOWNLOAD EXCEL FILE</a>
 </div>
 
 <div class="box">

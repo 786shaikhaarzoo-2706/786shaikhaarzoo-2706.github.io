@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -11,7 +12,7 @@
 
 <style>
 
-Replace your existing <style>...</style> section with this code. It will give your portfolio the same pink, lavender and dark-purple colour combination as your previous website, but with a more modern look.
+/* GENERAL */
 
 *{
     margin:0;
@@ -42,6 +43,19 @@ body{
     margin:auto;
 }
 
+/* DARK MODE */
+
+body.dark{
+    --bg:#1c102b;
+    --card:#2b1940;
+    --text:#f5ddff;
+    --secondary:#e0cce9;
+    --purple:#c084fc;
+    --border:#56376d;
+
+    background:linear-gradient(135deg,#21102f,#35164c,#241b43);
+}
+
 /* NAVBAR */
 
 nav{
@@ -57,10 +71,18 @@ nav{
     box-shadow:0 3px 15px #6900a822;
 }
 
+body.dark nav{
+    background:#29163c;
+}
+
 .logo{
     font-size:25px;
     font-weight:800;
     color:#580080;
+}
+
+body.dark .logo{
+    color:#d8a5ff;
 }
 
 nav ul{
@@ -74,6 +96,11 @@ nav ul a{
     text-decoration:none;
     font-size:14px;
     font-weight:600;
+    transition:0.3s;
+}
+
+body.dark nav ul a{
+    color:#f5ddff;
 }
 
 nav ul a:hover{
@@ -87,9 +114,10 @@ nav ul a:hover{
     border-radius:50%;
     cursor:pointer;
     color:white;
+    font-size:17px;
 }
 
-/* HERO */
+/* HERO SECTION */
 
 .hero{
     min-height:85vh;
@@ -108,10 +136,18 @@ nav ul a:hover{
     font-size:18px;
 }
 
+body.dark .hero h4{
+    color:#e0a5ff;
+}
+
 .hero h1{
     font-size:55px;
     margin:12px 0;
     color:#4b087b;
+}
+
+body.dark .hero h1{
+    color:#f5ddff;
 }
 
 .hero h2{
@@ -119,10 +155,18 @@ nav ul a:hover{
     color:#8500a8;
 }
 
+body.dark .hero h2{
+    color:#d8a5ff;
+}
+
 .hero p{
     color:#55505c;
     line-height:1.9;
     margin:20px 0;
+}
+
+body.dark .hero p{
+    color:#e0cce9;
 }
 
 .hero-icon{
@@ -132,6 +176,12 @@ nav ul a:hover{
 }
 
 /* BUTTONS */
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
 
 .btn{
     display:inline-block;
@@ -156,6 +206,11 @@ nav ul a:hover{
     background:transparent;
 }
 
+body.dark .btn-outline{
+    color:#e0a5ff;
+    border-color:#e0a5ff;
+}
+
 /* SECTIONS */
 
 section{
@@ -173,6 +228,14 @@ section{
     color:#a000a8;
 }
 
+body.dark .section-title{
+    color:#f5ddff;
+}
+
+body.dark .section-title span{
+    color:#d8a5ff;
+}
+
 /* ABOUT */
 
 .about-box{
@@ -184,6 +247,28 @@ section{
     line-height:2;
     color:#55505c;
     box-shadow:0 8px 25px #6900a822;
+    transition:0.3s;
+}
+
+.about-box:hover{
+    transform:translateY(-5px);
+}
+
+body.dark .about-box,
+body.dark .skill,
+body.dark .project,
+body.dark .goal-box,
+body.dark .contact-box{
+    background:#2b1940;
+    color:#f5ddff;
+    border-color:#56376d;
+}
+
+body.dark .about-box p,
+body.dark .project-content p,
+body.dark .goal-box p,
+body.dark .contact-box p{
+    color:#e0cce9;
 }
 
 /* SKILLS */
@@ -219,6 +304,10 @@ section{
     color:#580080;
 }
 
+body.dark .skill h3{
+    color:#e0a5ff;
+}
+
 /* PROJECT FILTERS */
 
 .filters{
@@ -235,12 +324,19 @@ section{
     color:#6900a8;
     cursor:pointer;
     font-weight:600;
+    transition:0.3s;
 }
 
 .filter-btn.active,
 .filter-btn:hover{
     background:linear-gradient(90deg,#a000a8,#580080);
     color:white;
+}
+
+body.dark .filter-btn{
+    background:#2b1940;
+    color:#e0a5ff;
+    border-color:#c084fc;
 }
 
 /* PROJECTS */
@@ -284,6 +380,10 @@ section{
     color:#580080;
 }
 
+body.dark .project-content h3{
+    color:#e0a5ff;
+}
+
 .project-content p{
     color:#55505c;
     font-size:14px;
@@ -322,6 +422,10 @@ section{
     color:#c000a8;
 }
 
+body.dark .project-links a{
+    color:#e0a5ff;
+}
+
 /* CAREER GOALS */
 
 .goal-box{
@@ -349,6 +453,14 @@ section{
     box-shadow:0 8px 25px #6900a822;
 }
 
+.contact-box h3{
+    color:#580080;
+}
+
+body.dark .contact-box h3{
+    color:#e0a5ff;
+}
+
 .contact-box p{
     color:#55505c;
     margin:15px 0;
@@ -373,6 +485,7 @@ section{
 
 .socials a:hover{
     transform:translateY(-5px);
+    box-shadow:0 5px 15px #6900a844;
 }
 
 /* FOOTER */
@@ -383,6 +496,12 @@ footer{
     color:#580080;
     background:#eed5fa;
     border-top:1px solid #d9b5ef;
+    line-height:2;
+}
+
+body.dark footer{
+    background:#29163c;
+    color:#e0a5ff;
 }
 
 /* ANIMATIONS */
@@ -446,6 +565,9 @@ footer{
     }
 
 }
+
+</style>
+
 </head>
 
 <body>
@@ -464,14 +586,14 @@ footer{
 <li><a href="#contact">Contact</a></li>
 </ul>
 
-<button class="theme" onclick="toggleTheme()">☀️</button>
+<button class="theme" onclick="toggleTheme()">🌙</button>
 
 </nav>
 
 
-<!-- HOME -->
-
 <div class="container">
+
+<!-- HOME -->
 
 <section class="hero" id="home">
 
@@ -527,7 +649,6 @@ Excel and Python through hands-on projects.
 
 My goal is to become a skilled Data Analyst
 and contribute to data-driven business decisions.
-
 </p>
 
 </div>
@@ -595,7 +716,6 @@ and contribute to data-driven business decisions.
 <button class="filter-btn" onclick="filterProjects('python',this)">Python</button>
 
 </div>
-
 
 <div class="projects-grid">
 
@@ -737,7 +857,7 @@ visualizations and business insights.
 </section>
 
 
-<!-- GOALS -->
+<!-- CAREER GOALS -->
 
 <section class="reveal">
 
@@ -808,16 +928,28 @@ Email Me
 
 <script>
 
-// DARK AND LIGHT MODE
+/* DARK MODE */
 
 function toggleTheme(){
 
-document.body.classList.toggle("light");
+document.body.classList.toggle("dark");
+
+let button=document.querySelector(".theme");
+
+if(document.body.classList.contains("dark")){
+
+button.innerHTML="☀️";
+
+}else{
+
+button.innerHTML="🌙";
+
+}
 
 }
 
 
-// PROJECT FILTER
+/* PROJECT FILTER */
 
 function filterProjects(category,button){
 
@@ -835,9 +967,7 @@ if(category==="all" || project.dataset.category===category){
 
 project.style.display="block";
 
-}
-
-else{
+}else{
 
 project.style.display="none";
 
@@ -848,7 +978,7 @@ project.style.display="none";
 }
 
 
-// SCROLL ANIMATION
+/* SCROLL ANIMATION */
 
 const observer=new IntersectionObserver(entries=>{
 
@@ -873,4 +1003,5 @@ observer.observe(element);
 </script>
 
 </body>
+
 </html>

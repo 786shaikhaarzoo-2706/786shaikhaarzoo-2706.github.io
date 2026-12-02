@@ -1,125 +1,864 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-<title>Aarzoo Shaikh - Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aarzoo Shaikh | Data Analyst Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
 <style>
-body {
-  font-family: 'Times New Roman', Times, serif;
-  background: linear-gradient(135deg, #ffe6f2, #e6ccff, #cce6ff);
-  color: #222;
-  text-align: center;
-  padding: 20px;
-  margin: 0;
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
 }
-h1 {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: 64px;
-  font-weight: 900;
-  text-transform: uppercase;
-  text-decoration: underline;
-  color: #4B0082;
-  text-shadow: 2px 2px 0px white;
-  margin-bottom: 5px;
+
+:root{
+--bg:#0b1020;
+--card:#151d33;
+--text:#ffffff;
+--secondary:#aab3c5;
+--purple:#a78bfa;
+--border:#29334c;
 }
-.subtitle {
-  font-size: 26px;
-  font-weight: bold;
-  text-transform: uppercase;
-  background: #4B0082;
-  color: white;
-  display: inline-block;
-  padding: 12px 28px;
-  border-radius: 25px;
+
+body.light{
+--bg:#f4f2ff;
+--card:#ffffff;
+--text:#17152b;
+--secondary:#55536a;
+--purple:#7139c6;
+--border:#ddd5f2;
 }
-h2 {
-  font-family: 'Times New Roman', Times, serif;
-  font-size: 38px;
-  font-weight: bold;
-  text-transform: uppercase;
-  text-decoration: underline;
-  color: white;
-  background: linear-gradient(90deg, #8B008B, #4B0082);
-  padding: 12px;
-  border-radius: 10px;
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--bg);
+color:var(--text);
+transition:0.4s;
 }
-h3 {
-  font-size: 30px;
-  font-weight: bold;
-  text-transform: uppercase;
-  color: #4B0082;
+
+.container{
+width:90%;
+max-width:1150px;
+margin:auto;
 }
-.card {
-  background: white;
-  max-width: 700px;
-  margin: 20px auto;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 5%;
+position:sticky;
+top:0;
+background:var(--bg);
+z-index:1000;
+border-bottom:1px solid var(--border);
 }
-p { font-size: 20px; }
-.btn {
-  display: inline-block;
-  background: #4B0082;
-  color: white;
-  padding: 12px 25px;
-  font-size: 20px;
-  font-weight: bold;
-  text-decoration: none;
-  border-radius: 25px;
-  margin: 10px;
+
+.logo{
+font-size:22px;
+font-weight:700;
+color:var(--purple);
 }
-.btn:hover { background: #8B008B; }
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul a{
+color:var(--text);
+text-decoration:none;
+font-size:14px;
+}
+
+nav ul a:hover{
+color:var(--purple);
+}
+
+.theme{
+background:var(--card);
+border:1px solid var(--border);
+padding:9px 13px;
+border-radius:50%;
+cursor:pointer;
+color:var(--text);
+}
+
+/* HERO */
+
+.hero{
+min-height:85vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:30px;
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero h4{
+color:var(--purple);
+font-size:18px;
+}
+
+.hero h1{
+font-size:55px;
+margin:12px 0;
+}
+
+.hero h2{
+font-size:27px;
+color:var(--purple);
+}
+
+.hero p{
+color:var(--secondary);
+line-height:1.9;
+margin:20px 0;
+}
+
+.hero-buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:var(--purple);
+color:#fff;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 25px #a78bfa55;
+}
+
+.btn-outline{
+border:1px solid var(--purple);
+color:var(--purple);
+background:transparent;
+}
+
+/* HERO ICON */
+
+.hero-icon{
+font-size:170px;
+color:var(--purple);
+filter:drop-shadow(0 0 25px #a78bfa55);
+}
+
+/* SECTION */
+
+section{
+padding:75px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:45px;
+}
+
+.section-title span{
+color:var(--purple);
+}
+
+/* ABOUT */
+
+.about-box{
+background:var(--card);
+border:1px solid var(--border);
+padding:35px;
+border-radius:15px;
+text-align:center;
+line-height:2;
+color:var(--secondary);
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.skill{
+background:var(--card);
+border:1px solid var(--border);
+padding:25px;
+border-radius:12px;
+text-align:center;
+transition:0.3s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+border-color:var(--purple);
+}
+
+.skill span{
+font-size:38px;
+}
+
+.skill h3{
+margin-top:12px;
+}
+
+/* PROJECT FILTERS */
+
+.filters{
+text-align:center;
+margin-bottom:30px;
+}
+
+.filter-btn{
+padding:9px 20px;
+margin:5px;
+border:1px solid var(--purple);
+border-radius:20px;
+background:transparent;
+color:var(--text);
+cursor:pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover{
+background:var(--purple);
+color:white;
+}
+
+/* PROJECTS */
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+border-color:var(--purple);
+}
+
+.project-image{
+height:175px;
+background:linear-gradient(135deg,#39206f,#a78bfa);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:75px;
+}
+
+.project-content{
+padding:23px;
+}
+
+.project-content h3{
+margin-bottom:12px;
+}
+
+.project-content p{
+color:var(--secondary);
+font-size:14px;
+line-height:1.8;
+}
+
+.tags{
+margin:15px 0;
+}
+
+.tags span{
+display:inline-block;
+background:#8b5cf622;
+color:var(--purple);
+padding:5px 10px;
+border-radius:5px;
+font-size:12px;
+margin:3px;
+}
+
+.project-links{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:15px;
+}
+
+.project-links a{
+text-decoration:none;
+color:var(--purple);
+font-size:13px;
+font-weight:600;
+}
+
+/* GOALS */
+
+.goal-box{
+background:var(--card);
+padding:30px;
+border:1px solid var(--border);
+border-radius:15px;
+text-align:center;
+}
+
+.goal-box p{
+color:var(--secondary);
+line-height:2;
+}
+
+/* CONTACT */
+
+.contact-box{
+text-align:center;
+background:var(--card);
+border:1px solid var(--border);
+padding:35px;
+border-radius:15px;
+}
+
+.contact-box p{
+color:var(--secondary);
+margin:15px 0;
+}
+
+.socials{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:25px;
+}
+
+.socials a{
+text-decoration:none;
+padding:12px 22px;
+background:var(--purple);
+color:white;
+border-radius:8px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+color:var(--secondary);
+border-top:1px solid var(--border);
+}
+
+/* ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(35px);
+transition:0.8s;
+}
+
+.reveal.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+nav{
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav ul{
+width:100%;
+justify-content:center;
+gap:13px;
+flex-wrap:wrap;
+}
+
+nav ul a{
+font-size:12px;
+}
+
+.hero{
+text-align:center;
+flex-direction:column;
+justify-content:center;
+padding:70px 0;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.hero-icon{
+font-size:110px;
+}
+
+.hero-buttons{
+justify-content:center;
+}
+
+.section-title{
+font-size:28px;
+}
+
+}
+
 </style>
 </head>
+
 <body>
 
-<h1>AARZOO SHAIKH</h1>
-<div class="subtitle">Data Analyst </div>
+<!-- NAVBAR -->
 
-<h2>About Me</h2>
-<div class="card">
-<p>I'M A BSC-IT STUDENT AND ASPIRING DATA ANALYST WITH HANDS-ON PRACTICE IN SQL, EXCEL, PYTHON, AND POWER BI.</p>
-  <p>I LOVE TURNING RAW DATA INTO CLEAR INSIGHTS THROUGH DASHBOARDS AND REPORTS. I ENJOY FINDING PATTERNS IN DATA AND PRESENTING IT IN A SIMPLE, EASY-TO-UNDERSTAND WAY.</p>
-  <p>CURRENTLY BUILDING MY SKILLS THROUGH PRACTICE PROJECTS AND COURSEWORK. OPEN TO INTERNSHIPS, FRESHER ROLES, AND LEARNING OPPORTUNITIES IN DATA ANALYSIS.</p>
+<nav>
+
+<div class="logo">Aarzoo.</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<button class="theme" onclick="toggleTheme()">☀️</button>
+
+</nav>
+
+
+<!-- HOME -->
+
+<div class="container">
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h4>HELLO, WELCOME TO MY PORTFOLIO</h4>
+
+<h1>I'm Aarzoo Shaikh</h1>
+
+<h2>Aspiring Data Analyst</h2>
+
+<p>
+I transform raw data into meaningful insights.
+Passionate about data analysis, visualization,
+SQL queries and creating interactive dashboards
+to support better business decisions.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn">View My Projects</a>
+
+<a href="resume.pdf" class="btn btn-outline" download>
+Download Resume
+</a>
+
 </div>
 
-<!-- MY SKILLS -->
-<section style="background: linear-gradient(#d5c5f5, #f5d5f5); padding: 20px; border-radius: 15px; text-align: center; margin: 15px;">
-  <h2 style="background: #6a0dad; color: white; padding: 8px; border-radius: 8px; text-decoration: underline;">MY SKILLS</h2>
-  <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 15px;">
-    <span style="background: #4b0082; color: white; padding: 6px 14px; border-radius: 20px; text-decoration: underline; font-weight: bold;">SQL</span>
-    <span style="background: #4b0082; color: white; padding: 6px 14px; border-radius: 20px; text-decoration: underline; font-weight: bold;">EXCEL</span>
-    <span style="background: #4b0082; color: white; padding: 6px 14px; border-radius: 20px; text-decoration: underline; font-weight: bold;">PYTHON</span>
-    <span style="background: #4b0082; color: white; padding: 6px 14px; border-radius: 20px; text-decoration: underline; font-weight: bold;">POWER BI</span>
-    <span style="background: #4b0082; color: white; padding: 6px 14px; border-radius: 20px; text-decoration: underline; font-weight: bold;">DATA ANALYSIS</span>
-  </div>
+</div>
+
+<div class="hero-icon">📊</div>
+
 </section>
-<h2>My Projects</h2>
 
-<div class="card">
-<h3>✈️ Airline Dashboard</h3>
-<p>Airline booking data analysis with 5 sheets - Data, Pivot Table, Country, Gender and About. Interactive dashboard made in Excel.</p>
-<a class="btn" href="Airline Dashboard.xlsx" download>📥 Download Excel File</a>
-<br>
-<a class="btn" href="Airline Dashboard.xlsx">👀 View File</a>
+
+<!-- ABOUT -->
+
+<section id="about" class="reveal">
+
+<h2 class="section-title">About <span>Me</span></h2>
+
+<div class="about-box">
+
+<p>
+Hi! I'm Aarzoo Shaikh, a BSc IT graduate and
+aspiring Data Analyst.
+
+I enjoy working with data, discovering patterns,
+solving problems and creating meaningful reports.
+
+I have practical experience working with SQL,
+Excel and Python through hands-on projects.
+
+My goal is to become a skilled Data Analyst
+and contribute to data-driven business decisions.
+
+</p>
+
 </div>
 
-<!-- 1. ECOMMERCE PROJECT -->
-<div class="project-card">
-  <h3>1. ECOMMERCE ANALYSIS - SQL PROJECT</h3>
-  <p>
-    ANALYZED ECOMMERCE SALES DATA USING SQL TO FIND TOP PRODUCTS,
-    TOP CUSTOMERS AND REVENUE TRENDS. USED JOINS, GROUP BY AND
-    AGGREGATE FUNCTIONS TO GET BUSINESS INSIGHTS.
-  </p>
-  <p><b>TOOLS: SQL | EXCEL</b></p>
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills" class="reveal">
+
+<h2 class="section-title">My <span>Skills</span></h2>
+
+<div class="skills-grid">
+
+<div class="skill">
+<span>🐍</span>
+<h3>Python</h3>
 </div>
 
-<h2>Contact</h2>
-<div class="card">
-<p>Email: aarzoo@example.com</p>
-<p>GitHub: github.com/786shaikhaarzoo-2706</p>
+<div class="skill">
+<span>🗄️</span>
+<h3>SQL</h3>
 </div>
+
+<div class="skill">
+<span>📗</span>
+<h3>Excel</h3>
+</div>
+
+<div class="skill">
+<span>📊</span>
+<h3>Data Analysis</h3>
+</div>
+
+<div class="skill">
+<span>📈</span>
+<h3>Data Visualization</h3>
+</div>
+
+<div class="skill">
+<span>⚙️</span>
+<h3>Power Query</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects" class="reveal">
+
+<h2 class="section-title">My <span>Projects</span></h2>
+
+<div class="filters">
+
+<button class="filter-btn active" onclick="filterProjects('all',this)">All</button>
+
+<button class="filter-btn" onclick="filterProjects('excel',this)">Excel</button>
+
+<button class="filter-btn" onclick="filterProjects('sql',this)">SQL</button>
+
+<button class="filter-btn" onclick="filterProjects('python',this)">Python</button>
+
+</div>
+
+
+<div class="projects-grid">
+
+<!-- AIRLINE -->
+
+<div class="project" data-category="excel">
+
+<div class="project-image">✈️</div>
+
+<div class="project-content">
+
+<h3>Airline Dashboard</h3>
+
+<p>
+Created an interactive Excel dashboard
+to analyze airline booking data,
+passenger trends and performance.
+</p>
+
+<div class="tags">
+<span>Excel</span>
+<span>Pivot Tables</span>
+<span>Dashboard</span>
+</div>
+
+<div class="project-links">
+
+<a href="#" target="_blank">View Project →</a>
+
+<a href="#" target="_blank">Download File →</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- BANKING -->
+
+<div class="project" data-category="sql">
+
+<div class="project-image">🏦</div>
+
+<div class="project-content">
+
+<h3>Banking Data Analysis</h3>
+
+<p>
+Analyzing banking customer data using SQL.
+Working with joins, subqueries, CTEs,
+aggregations and window functions.
+</p>
+
+<div class="tags">
+<span>MySQL</span>
+<span>SQL</span>
+<span>Data Cleaning</span>
+</div>
+
+<div class="project-links">
+
+<a href="#" target="_blank">View Project →</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- ECOMMERCE -->
+
+<div class="project" data-category="sql">
+
+<div class="project-image">🛒</div>
+
+<div class="project-content">
+
+<h3>E-Commerce Analysis</h3>
+
+<p>
+Analyzed e-commerce sales data to identify
+top products, customers and revenue trends
+using SQL queries.
+</p>
+
+<div class="tags">
+<span>SQL</span>
+<span>MySQL</span>
+<span>Business Analysis</span>
+</div>
+
+<div class="project-links">
+
+<a href="#" target="_blank">View Project →</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- PYTHON -->
+
+<div class="project" data-category="python">
+
+<div class="project-image">🐍</div>
+
+<div class="project-content">
+
+<h3>Python Data Analysis</h3>
+
+<p>
+Add your Python data analysis project here.
+Include your dataset, analysis,
+visualizations and business insights.
+</p>
+
+<div class="tags">
+<span>Python</span>
+<span>Pandas</span>
+<span>Matplotlib</span>
+</div>
+
+<div class="project-links">
+
+<a href="#" target="_blank">View Project →</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GOALS -->
+
+<section class="reveal">
+
+<h2 class="section-title">My <span>Career Goals</span></h2>
+
+<div class="goal-box">
+
+<p>
+🎯 Become a professional Data Analyst.<br>
+📊 Build real-world data analytics projects.<br>
+💻 Improve my SQL, Excel and Python skills.<br>
+🚀 Contribute to data-driven business solutions.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="reveal">
+
+<h2 class="section-title">Contact <span>Me</span></h2>
+
+<div class="contact-box">
+
+<h3>Let's Connect!</h3>
+
+<p>
+I'm open to internships, fresher opportunities
+and Data Analyst roles.
+</p>
+
+<div class="socials">
+
+<a href="https://github.com/YOUR_USERNAME" target="_blank">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+LinkedIn
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+Email Me
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Aarzoo Shaikh | Data Analyst Portfolio</p>
+
+<p>Turning Data Into Insights 💜</p>
+
+</footer>
+
+
+<script>
+
+// DARK AND LIGHT MODE
+
+function toggleTheme(){
+
+document.body.classList.toggle("light");
+
+}
+
+
+// PROJECT FILTER
+
+function filterProjects(category,button){
+
+let projects=document.querySelectorAll(".project");
+
+let buttons=document.querySelectorAll(".filter-btn");
+
+buttons.forEach(btn=>btn.classList.remove("active"));
+
+button.classList.add("active");
+
+projects.forEach(project=>{
+
+if(category==="all" || project.dataset.category===category){
+
+project.style.display="block";
+
+}
+
+else{
+
+project.style.display="none";
+
+}
+
+});
+
+}
+
+
+// SCROLL ANIMATION
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("show");
+
+}
+
+});
+
+});
+
+document.querySelectorAll(".reveal").forEach(element=>{
+
+observer.observe(element);
+
+});
+
+</script>
 
 </body>
 </html>
